@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shmirre"
+  short_description: "Keep the Windows session periodically active"
+  default_prompt: "Use $shmirre to start keeping this Windows session active."
